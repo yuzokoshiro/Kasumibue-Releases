@@ -2,7 +2,7 @@
 
 **Windows x64 · VST3 · Beta**
 
-[Windows 版をダウンロード / Download for Windows](https://github.com/yuzokoshiro/Kasumibue-Releases/releases/download/v0.3.15-beta/Kasumibue-0.3.15-Windows-x64-Clean.zip)
+[Windows 版をダウンロード / Download for Windows](https://github.com/yuzokoshiro/Kasumibue-Releases/releases/download/v0.3.15-beta/Kasumibue-0.3.15-Windows-x64-Clean.zip)　｜　[バージョン履歴 / Releases](https://github.com/yuzokoshiro/Kasumibue-Releases/releases)
 
 笙（しょう）、篳篥（ひちりき）、龍笛（りゅうてき）の音を物理モデルで合成する雅楽の三管音源です。鍵盤での演奏に加え、三管による即興演奏も楽しめます。
 
